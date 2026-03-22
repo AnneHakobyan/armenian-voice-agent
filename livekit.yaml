@@ -1,0 +1,5 @@
+bind_addresses: 
+  - "0.0.0.0" 
+port: 7880 
+keys: 
+  devkey: devsecret_armenian_bank_agent_2026 
